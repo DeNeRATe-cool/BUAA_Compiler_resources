@@ -1,0 +1,153 @@
+// #include <stdio.h>
+
+// int getint() {
+//     int t;
+//     scanf("%d", &t);
+//     while(getchar() != '\n');
+//     return t;
+// }
+
+const int t1 = 1;
+const int t2 = 1 + 2;
+const int a = 1, b = 2;
+const int c = 0 + 0;
+const int int1[1] = {0 + 0};
+const int int2[2] = {1};
+const int int3[3] = {1, 2, 3};
+const int int4[4] = {4};
+
+int t3 = 1;
+int t4 = 1 + 2;
+int aa = 1, bb = 2;
+int cc = 0 + 0;
+int int11[1] = {0 + 0};
+int int22[2] = {1};
+int int33[3] = {1, 2, 3};
+int int44[4];
+
+void func1() {
+    static int funa = 1;
+    static int funb = 2, func = 3;
+	return;
+}
+
+int func2(int a) {
+	return 1 + 2 * 3 / 4 % 5 - 6;
+}
+
+int func3(int a[]) {
+    a[0] = 1;
+	return 4 + 3;
+}
+
+int func4() {
+    int c, b = 2;
+    c = b + 1;
+    return 4;
+}
+
+int func5(int a, int b) {
+    return 2;
+}
+
+int main() {
+    printf("22375080\n");
+
+    int test_input = getint();
+    printf("%d\n", test_input);
+
+    int a1 = +0, a2 = -0;
+    int a3 = (0 + 0);
+    int a4[2] = {1};
+    int a5 = int3[0] + int3[1];
+
+    int CAL = 1 + 1 * 2 + 1 / 1 + 1 % 1;
+    CAL = CAL + 1;
+
+    func1();
+    func2(1);
+    func3(a4);
+    func5(1, 2);
+
+
+    if(0 == 0) {
+        ;
+    }
+
+    if(0 != 0) {
+
+    }
+
+    if(0 > 0) {
+
+    }
+    
+    if(0 < 0) {
+
+    }
+
+    if(0 >= 0) {
+
+    }
+
+    if(0 <= 0) {
+
+    }
+
+    if(0 + 0 > 1) {
+
+    }
+
+    if(1 && 1) {
+
+    }
+
+    if(1 || 0) {
+
+    }
+
+    if(0 < 0 || 1 && 1) {
+
+    }
+
+    if(!1) {
+
+    } else {
+        
+    }
+
+    int i, j;
+    for(i = 1, j = 2; i <= 2; i = i + 1) {
+        continue;
+    }
+
+    for(; i <= 2; i = i + 1) {
+        
+    }
+
+    for(i = 1; ; i = i + 1) {
+        break;
+    }
+
+    for(i = 1; i <= 0; ) {
+
+    }
+
+    for(; ; i = i + 1) {
+        break;
+    }
+    
+    for(; i <= 0;) {
+        break;
+    }
+
+    for(i = 1; ;) {
+        break;
+    }
+
+    for(;;) {
+        break;
+    }
+
+    return 0;
+}
